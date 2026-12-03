@@ -1,0 +1,54 @@
+# Chapter 1
+## 1.0 Introduction
+
+### 1.1 Background of the Study
+
+Road flooding is a recurring problem in low-lying areas of Metro Manila, especially in cities along major river basins such as Valenzuela City. A study by Mamuyac et al. (2025) showed that floodwater on Metro Manila roads sharply reduces vehicle speed and flow, with depths above 25 centimeters causing lane closures and reducing vehicle flow by 40% to 70% per lane kilometer. This is worsened by multi-scale rainfall drivers across Metro Manila, as examined by Llorin and Dairaku (2026), while Bagtasa (2023) characterized how Enhanced Habagat events bring prolonged, intense monsoon rain over the region. However, general rainfall advisories cannot tell motorists if a road section is passable, since street depth depends on local elevation and drainage. Along the Tullahan River in Quezon City and Valenzuela City, Talavera et al. (2024) documented heavy macroplastic and waste buildup across urban river segments, reflecting waste pressures along the waterway bordering Barangay Marulas.
+
+Various monitoring approaches have been employed to address these gaps and improve flood awareness for motorists and local responders. Esparza et al. (2024) showed that crowdsourced 3-1-1 flood reports, validated against gauge records, can monitor road network inundation and supplement physical sensors. Similarly, Songchon et al. (2021) demonstrated that assessing the quality and spatiotemporal alignment of crowdsourced social media flood data reduces uncertainty in flood management. However, deploying physical water-level sensors on public streets requires permits and upkeep, while El Niño shifts make waiting for live floods unreliable; more broadly, Mercado et al. (2020) identified institutional and upkeep barriers to flood risk management in Metro Manila. Where live observations are unavailable, numerical simulations can generate storm scenarios, though Chen et al. (2024) showed that urban flood simulations are highly sensitive to input rainfall spatial resolution.
+
+One strategy becoming increasingly common is combining storm simulation with deep recurrent neural networks. The study of Chen and Wang (2026) demonstrated that pairing hydrodynamic runoff simulation with deep learning accurately predicts urban flood depths across historical and design storm events. In river water-level flood prediction, Cho et al. (2022) noted that Gated Recurrent Unit (GRU) networks simplify the three-gate LSTM design into two gates to reduce parameters and training time. Furthermore, quantile regression estimates lower, middle, and upper bounds to represent uncertainty, while Pasche and Engelke (2024) demonstrated the effectiveness of recurrent neural networks with extreme quantile regression in flood risk forecasting.
+
+To address the gaps in street-level flood data, the practical limits of physical sensor installation, and the need for short-term depth predictions at the barangay level, this study proposes *BantayBaha: Road-Level Flood Nowcasting and Risk Mapping System for Barangay Marulas, Valenzuela City Using Historical Storm Replay*. Dedicated strictly to Barangay Marulas as the target local beneficiary, BantayBaha will use historical storm replay and deep learning as a cost-effective software alternative to field sensors—enabling Barangay Marulas officials, Barangay Disaster Risk Reduction and Management Committee (BDRRMC) personnel, residents, and local commuters to view estimated road depths, 15-to-60-minute forecasts, and moderated reports. This research will cover the ongoing design, development, and future evaluation of BantayBaha as a barangay-scoped web platform for road-level flood risk mapping in Barangay Marulas.
+
+### 1.2 Statement of the Problem
+
+Road-level flood monitoring and short-term depth forecasting are key challenges in barangay-level flood preparedness; within Barangay Marulas, from estimating street water depth to checking corridor passability, timely local data is vital for barangay monitoring and safe local travel. Furthermore, historical storm replay paired with deep learning is an emerging trend for testing flood models under repeatable conditions without costly roadside hardware. Thus, this study aims to develop and evaluate *BantayBaha: Road-Level Flood Nowcasting and Risk Mapping System for Barangay Marulas, Valenzuela City Using Historical Storm Replay*.
+
+Specifically, this seeks to answer the following questions:
+
+1. How can a historical storm replay module convert recorded storm rainfall into estimated road water-level readings for two flood-prone road sections in Barangay Marulas?;
+2. How can a Quantile-GRU model be trained to forecast road water depth 15, 30, 45, and 60 minutes in advance and be compared against baseline forecasting methods?;
+3. How can a web mapping portal display current water depth, short-term forecasts, historical trends, and vehicle passability based on MMDA flood gauge levels?;
+4. How can a moderated community reporting feature be integrated where registered users can submit road passability observations to be reviewed by an administrator?;
+5. How will the system perform in terms of forecasting accuracy (MAE, RMSE, and interval coverage) and software quality based on the ISO/IEC 25010 standard?
+
+### 1.3 Objectives of the Study
+
+#### 1.3.1 General Objectives
+
+To develop a software-based road-level flood nowcasting and risk mapping system specifically for Barangay Marulas, Valenzuela City as the sole local barangay beneficiary, integrating historical weather data, estimated water-level readings, and moderated community reports for selected flood-prone barangay road sections.
+
+#### 1.3.2 Specific Objectives
+
+1. To develop a historical storm replay module that will convert recorded rainfall from past storms into estimated road water-level readings for two flood-prone road sections in Barangay Marulas, using a documented drainage model;
+2. To train a Quantile-GRU nowcasting model that will forecast road water depth 15, 30, 45, and 60 minutes in advance, and compare its accuracy against baseline forecasting methods;
+3. To build a web mapping portal that will display current water depth, short-term forecasts, historical trends, and vehicle passability indicators based on MMDA flood gauge levels;
+4. To integrate a moderated community reporting feature where registered users can submit road passability observations to be reviewed by an administrator before public display; and
+5. To evaluate the system’s forecasting accuracy (MAE, RMSE, and forecast interval coverage) and software quality compliance using the ISO/IEC 25010 standard.
+
+### 1.4 Scope and Limitation
+
+The application and its beneficiary scope will be strictly limited to the local barangay—Barangay Marulas, Valenzuela City—focusing only on road-level flood depth estimation, short-term forecasting, and risk mapping for two flood-prone barangay road sections near the Tullahan River. Citywide Valenzuela City local government operations, external municipal disaster offices, and neighboring barangays will not be covered so that local drainage behavior and barangay-specific passability are modeled clearly within a manageable scope. The system will serve as a historical storm replay environment where archived hourly rainfall from past storms, obtained from ERA5 data via Open-Meteo, will be converted into minute-by-minute estimated road depth readings and smoothed using trailing median and exponential filters. In relation, the system will not use physical ultrasonic sensors, solar panels, or LoRa hardware, since field installation requires permits and upkeep while El Niño shifts make waiting for live floods unreliable. Consequently, citywide vehicle routing, SMS alerts, and emergency dispatch will be excluded to focus on repeatable barangay-level model testing rather than live safety certification.
+
+Along with the storm replay simulator, the forecasting module, web mapping portal, and moderated reporting feature will provide a framework for model evaluation and flood visualization. The forecasting module will predict road water depth at 15, 30, 45, and 60 minutes ahead every five scenario minutes using a Quantile-GRU model (10th, 50th, and 90th percentiles) and compare results against Persistence and Linear Trend baselines. Passability indicators will use MMDA gauge levels and depth bands (below 15 cm, 15 to 40 cm, and above 40 cm), with roles for Guests, Reporters submitting test reports, Researchers running replays, and Administrators reviewing them.
+
+BantayBaha will be developed using React, TypeScript, Tailwind CSS, and Leaflet for the frontend, Python, FastAPI, and PyTorch for the backend and forecasting model, PostgreSQL for storage, and Docker Compose for local service packaging. It will only be available on web browsers and will not include native mobile apps. Upon completion of development, the study will assess the system using Mean Absolute Error (MAE), Root Mean Square Error (RMSE), and interval coverage on held-out storm events, alongside ISO/IEC 25010 software quality evaluations conducted with IT experts and local Barangay Marulas stakeholders (residents, local commuters, and motorists). Findings may be influenced by simplified drainage assumptions, historical rainfall resolution, and simulated depth readings.
+
+### 1.5 Significance of the Study
+
+**Barangay Marulas Officials and BDRRMC Personnel.** As the primary local beneficiary of the study, Barangay Marulas officials and Barangay Disaster Risk Reduction and Management Committee (BDRRMC) personnel will gain a cost-effective, software-based storm replay and road-level risk mapping tool without the permit requirements, equipment damage, theft, and upkeep costs associated with placing physical sensors on public streets. The platform will serve as a supplemental barangay-level visualization and preparedness tool dedicated to monitoring flood-prone corridors within Barangay Marulas rather than relying solely on general weather advisories.
+
+**Barangay Marulas Residents, Local Commuters, and Motorists.** The application will provide residents, commuters, and motorists within Barangay Marulas a localized web platform to view estimated road water depths, 15-to-60-minute forecasts, and MMDA-aligned passability levels along flood-prone barangay streets. This will help local community members track flood trends through charts and moderated reports and make safer local travel decisions when general weather reports lack barangay street-level depth data.
+
+**Future Researchers.** Researchers will use this study to examine how Quantile-GRU models perform against simple baseline methods using historical storm replay at the barangay road scale. This will also serve as a localized reference for barangay-level flood forecasting and the future integration of physical sensors.

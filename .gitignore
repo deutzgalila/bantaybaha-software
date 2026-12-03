@@ -1,0 +1,38 @@
+# Environment & secrets (allow sanitized .env.example)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Local DB dumps, runtime logs & large generated ML artifacts
+*.dump
+*.bak
+logs/
+*.log
+ml/artifacts/checkpoints/
+ml/data/raw_cache/
+postgres_data/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

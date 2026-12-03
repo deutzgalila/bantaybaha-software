@@ -1,0 +1,32 @@
+# Marulas locale verification: follow-up evidence check
+
+Checked 11 November 2026. Scope: bounded follow-up to [the candidate register](BANTAYBAHA_STUDY_AREA_CANDIDATES.md), using five search queries and direct retrieval of official pages and their document links. No locale was selected, manuscript changed, contact made, form submitted, or coordinates invented.
+
+**Decision support:** Marulas remains a reasonable **provisional candidate for further verification** because the existing primary-source index leads name two flooding locations. This pass did **not** obtain an inspectable full flood report or boundary map and therefore cannot upgrade Marulas to a document-verified study locale or claim that 2–3 distinct road sections have been established. A team may nominate it for investigation while retaining `[STUDY_BARANGAY]` in the manuscript until its selection and evidence checks are recorded.
+
+## What was actually inspected
+
+| Source | Inspection and implication |
+| --- | --- |
+| [City barangay directory](https://valenzuela.gov.ph/3s-centers-barangays/) | Opened HTML. Marulas and Karuhatan appear in District 2; Pulo and Wawang Pulo have separate District 1 entries. This establishes distinct listed barangays, not road geometry or boundaries. |
+| [City Planning and Development Documents](https://valenzuela.gov.ph/planning-and-development-documents/) | Opened HTML. Its City Ecological Profile and Valenzuela Maps links lead to the collections below. This provides a first-party route to documents whose old city PDF URLs now fail. |
+| [City-linked ecological-profile collection](https://linktr.ee/valenzuela.ecologicalprofile) | Opened HTML. Lists profiles for 2018–2025 and a Barangay Ecological Profile. The [2025 PDF viewer](https://drive.google.com/file/d/1Q3xbHLQvQ_2OQPHFfYeD4hFsRHZHO2n5/view?usp=sharing) exposed only a loading shell; direct download was inaccessible through the research tool. Its contents were not inspected. |
+| [City-linked maps collection](https://linktr.ee/valenzuelacity.mapsandplans) | Opened HTML. Links to LCCAP 2017–2030, Drainage Master Plan, and [BARANGAY MAPS](https://drive.google.com/drive/folders/1BmZJmar15LQum6UqO7kc0IevGwttBFF2?usp=sharing). The map folder exposed no inspectable file inventory in the tool. No map, boundary, road alignment, or drainage connection was verified. |
+| [Barangay Ecological Profile access form](https://docs.google.com/forms/d/e/1FAIpQLSdTOC-k8vaYAliUuWLI0mzDqrkrVT4kSF2Ko8aUSe2kdcoSpQ/viewform?usp=dialog) and [2019 ecological-profile access form](https://docs.google.com/forms/d/e/1FAIpQLSfz0wUJ9k49cWH0uULEoNMcax1h8a61imLnKZYLnE4tfZvKcA/viewform?usp=sharing) | Opened forms. They request names, office/school/department and privacy consent before redirecting to the resource. No submission was made. Seeing the forms does not establish the underlying document contents or access terms. |
+
+## Road evidence remains indexed, not full-document verified
+
+- **NDRRMC SitRep 40:** [Original government PDF](https://ndrrmc.gov.ph/attachments/article/4259/SitRep_No_40_for_the_Combined_Effects_of_Southwest_Monsoon_and_TCs_BUTCHOY_and_CARINA_2024.pdf). A targeted search again returned the Valenzuela table at p. 98/415, with a Pio Val/MacArthur intersection entry and a Tullahan-to-Don Pedro Subdivision, Marulas entry. Both have subsided status. Opening the PDF returned **403 Forbidden**. Preserve SA1's indexed-only qualification; the complete table and cover were not inspected here.
+- **NDRRMC SitRep 23:** [Original government PDF](https://ndrrmc.gov.ph/attachments/article/4259/SitRep_No_23_for_the_Combined_Effects_of_Southwest_Monsoon_TC_BUTCHOY_2024_and_TC_CARINA_2024.pdf). The indexed p. 179/293 table associates the Tullahan-to-Don Pedro corridor with MacArthur Highway, national-primary classification, a passable report on 26 July 2024 at 11:35 a.m., and 25 July in the not-passable column. This was an indexed passage, not a newly inspected PDF. It does not establish flood-onset time, current passability, or coordinates.
+- **City flood susceptibility:** [Old 2019 ecological-profile PDF URL](https://valenzuela.gov.ph/download/pdf/EcologicalProfile2019.pdf). The search index exposed Map 5's description of susceptibility near Malabon, naming Marulas and Karuhatan. Direct opening returned **404 Not Found**. The actual map was not visually inspected. The newer city-linked collections above are a useful retrieval route, not replacement map evidence already in hand.
+
+No accessible original-report mirror or inspectable original city road-flood advisory was found within this bounded search. Repeated situation reports from the same July 2024 episode are not independent flood events. Two named entries also do not automatically establish two distinct represented road sections: a point near an intersection may overlap the named highway corridor.
+
+## Exact remaining prerequisites
+
+1. Retrieve and inspect the relevant original NDRRMC table pages or original city advisories, preserving report date, table headings, location hierarchy, observation/status dates and source files. Resolve whether the named entries are points, frontages, or corridor extents.
+2. Obtain and inspect a city-linked barangay map or suitable authoritative boundary/road dataset; record edition, provenance, coordinate system, accuracy and reuse conditions. Check section interiors and endpoints against the boundary. A publicly mapped reference position may help orientation but cannot settle a disputed legal boundary.
+3. Define **two** distinct candidate sections first: official road name, unambiguous start/end landmarks, endpoint coordinates, monitoring coordinate, and the flooding evidence that actually covers each. Add a third only if it has its own defensible section definition and supporting evidence. Do not manufacture a second or third site by splitting an unverified corridor.
+4. Record the team's barangay/count decision and limitations, then update locale-dependent manuscript claims and maps. Installation permission is not a prerequisite for the agreed software-only simulation. Any observations or hardware proposed later require their own feasibility checks.
+
+The geographic evidence can justify representing documented places after verification. It does not supply measured depth histories, validate generated depths, establish hydraulic coupling between locations, or certify road safety. Those limits remain governed by the [development brief](../planning/decisions/PROJECT_BRIEF.md).
