@@ -1,0 +1,42 @@
+{
+  "event_order": [
+    "typhoon_pedring_2011",
+    "enhanced_habagat_2012",
+    "enhanced_habagat_2013",
+    "typhoon_carina_2024",
+    "typhoon_kristine_2024",
+    "typhoon_ulysses_2020"
+  ],
+  "splits": {
+    "train": [
+      "typhoon_pedring_2011",
+      "enhanced_habagat_2012",
+      "enhanced_habagat_2013"
+    ],
+    "validation": [
+      "typhoon_carina_2024"
+    ],
+    "test": [
+      "typhoon_kristine_2024",
+      "typhoon_ulysses_2020"
+    ]
+  },
+  "seed": 42,
+  "sigma": 0.6,
+  "section_params": {
+    "A": {
+      "runoff_coeff": 2.8,
+      "drainage_rate": 0.013,
+      "delta": 0.06
+    },
+    "B": {
+      "runoff_coeff": 3.4,
+      "drainage_rate": 0.012,
+      "delta": 0.05
+    }
+  },
+  "issue_interval": 5,
+  "artifact_sha256": "f80b25dcbe159df0882d3e8eedf719476cda7e1acc24b3c2ed85513f9404cd28",
+  "torch_version": "2.15.0+cpu",
+  "data_manifest": "/home/deutz/YearIII/SOFE311/FINALS/bantaybaha-software/data/storms/manifest.json"
+}

@@ -1,0 +1,35 @@
+# Git metadata
+.git
+.gitignore
+
+# Secrets and local environment (never enter an image)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python local state
+backend/.venv
+**/__pycache__
+**/*.py[cod]
+backend/.pytest_cache
+backend/.mypy_cache
+backend/bantaybaha.db
+
+# Frontend local state
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# Logs and local backups
+**/*.log
+logs/
+*.dump
+*.bak
+postgres_data/
+
+# OS
+.DS_Store
+Thumbs.db
