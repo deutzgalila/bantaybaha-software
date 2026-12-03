@@ -20,11 +20,14 @@ venv/
 node_modules/
 frontend/dist/
 frontend/.vite/
+*.tsbuildinfo
 *.local
 
 # Local DB dumps, runtime logs & large generated ML artifacts
 *.dump
 *.bak
+*.db
+*.sqlite3
 logs/
 *.log
 ml/artifacts/checkpoints/
